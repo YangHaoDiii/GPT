@@ -104,6 +104,3 @@ Codex 桌面端第一次登录时会要求验证手机号，没有海外号码�
 ## 帮助与交流
 
 - 帮助中心：<https://prodclub.ai/help?pc=3RNWSQ>
-- QQ 交流群：110949394（扫码加入）
-
-<p align="center"><img src="assets/qq-group.jpg" width="320" alt="QQ 交流群 110949394"></p>
